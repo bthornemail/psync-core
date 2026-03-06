@@ -1,0 +1,19 @@
+{
+  "v": "psynccore.wave-compat.fixture-manifest.v0",
+  "description": "Pinned fixture references for Wave30/Wave31 compatibility parity scaffolding.",
+  "source_repo": "../metaverse-kit",
+  "refs": [
+    "../metaverse-kit/dev-docs/wave30/evidence-surface.chords.v0.json",
+    "../metaverse-kit/dev-docs/wave30/evidence-surface.uart.esp32.v0.bin",
+    "../metaverse-kit/dev-docs/wave30/evidence-surface.uart.esp32.v0.ndjson",
+    "../metaverse-kit/dev-docs/wave30/evidence-surface.frames.leds240.esp32.v0.ndjson",
+    "../metaverse-kit/dev-docs/wave31/golden/hardware-decode-receipt.v0.json",
+    "../metaverse-kit/dev-docs/wave31/golden/frame-verify-result.v0.json",
+    "../metaverse-kit/dev-docs/wave31/must-reject/bad-header.bin",
+    "../metaverse-kit/dev-docs/wave31/must-reject/truncated.bin",
+    "../metaverse-kit/dev-docs/wave31/must-reject/trailing-garbage.bin",
+    "../metaverse-kit/dev-docs/wave31/must-reject/wrong-length.bin",
+    "../metaverse-kit/dev-docs/wave31/must-reject/reordered.bin",
+    "../metaverse-kit/dev-docs/wave31/must-reject/crc-mismatch.bin"
+  ]
+}

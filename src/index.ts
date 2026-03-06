@@ -6,3 +6,4 @@ export * from './state-mapper';
 export * from './state-codec';
 export * from './decentralized';
 export * from './projection-sync';
+export * from './wave-compat';

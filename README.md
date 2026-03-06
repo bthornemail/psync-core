@@ -39,6 +39,7 @@ npm run cli:replay-projection -- <path-to-projection-log.ndjson>
 - `state-codec`: wire codecs for sensor/fano payloads
 - `projection-sync`: deterministic 6-step two-party projection contract
 - `decentralized`: signed envelope/log/replay + NDJSON/file helpers
+- `wave-compat`: Wave30/Wave31 adapter contract scaffolding
 
 ## Module Overview
 
@@ -129,6 +130,18 @@ Main APIs:
   - `exportEventLogNdjson` / `importEventLogNdjson`
   - `exportProjectionStepLogNdjson` / `importProjectionStepLogNdjson`
   - file helpers: `write*Ndjson` / `read*Ndjson`
+
+### Wave compatibility layer (scaffold)
+
+Core files:
+- `src/wave-compat/types.ts`
+- `src/wave-compat/index.ts`
+- `src/wave-compat/README.md`
+
+Status:
+- contract-only adapter surfaces for future Wave30/Wave31 parity
+- stable adapter IDs frozen
+- runtime hooks intentionally throw `not implemented` until the adapter lane lands
 
 ## Usage Examples
 

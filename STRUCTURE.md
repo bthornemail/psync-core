@@ -24,6 +24,10 @@ modules/psync-core/
     state-codec.ts
     projection-sync.ts
     decentralized.ts
+    wave-compat/
+      index.ts
+      types.ts
+      README.md
   test/
     engine.test.ts
     codec.test.ts
@@ -32,9 +36,12 @@ modules/psync-core/
     projection-sync.test.ts
     decentralized.test.ts
     cli.test.ts
+    wave-compat-parity.contract.test.ts
     fixtures/
       sensor-frame-wire.v1.golden.json
       fano-state-wire.v1.golden.json
+      wave-compat/
+        wave30-wave31-fixture-manifest.json
 ```
 
 ## Purpose
@@ -47,10 +54,12 @@ modules/psync-core/
 - `src/state-codec.ts`: versioned wire codecs for sensor/fano payloads.
 - `src/projection-sync.ts`: two-party projection sync contract (`private7/public241`, deterministic turn, fail-fast commit).
 - `src/decentralized.ts`: signed envelopes, append-only logs, replay reducers, NDJSON/file helpers.
+- `src/wave-compat/*`: Wave30/Wave31 adapter contract scaffolding (no implementation yet).
 - `scripts/*.ts`: CLI utilities for NDJSON verification and projection replay.
 - `examples/quickstart.ts`: runnable end-to-end usage sample.
 - `test/*.test.ts`: unit and integration tests across protocol, mapping, sync, decentralized logging, and CLI tools.
 - `test/fixtures/*`: golden wire payload fixtures for compatibility checks.
+- `test/fixtures/wave-compat/*`: pinned fixture references used by the adapter parity scaffold.
 - `package.json`: module identity (`@psync/core`) and export entrypoint.
 - `package-lock.json`: pinned dependency graph for reproducible local runs.
 - `AGENTS.md`: agent-operational constraints, invariants, extension patterns.
