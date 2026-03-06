@@ -1,0 +1,23 @@
+{
+  "name": "@psync/core",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "sideEffects": false,
+  "scripts": {
+    "quickstart": "tsx examples/quickstart.ts",
+    "cli:verify": "node --import tsx scripts/verify-ndjson.ts",
+    "cli:replay-projection": "node --import tsx scripts/replay-projection-ndjson.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest --run"
+  },
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.3.3",
+    "typescript": "^5.9.3",
+    "tsx": "^4.20.6",
+    "vitest": "^4.0.18"
+  }
+}

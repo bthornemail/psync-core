@@ -1,0 +1,32 @@
+{
+  "format": "psync.fano-state.v1",
+  "payload": {
+    "schemaVersion": "1.0.0",
+    "createdAt": "2026-03-05T12:00:00.000Z",
+    "data": {
+      "timestampMs": 1710000002222,
+      "channels": {
+        "awareness": 0.125,
+        "wisdom": 0.125,
+        "order": 0.125,
+        "belonging": 0.125,
+        "curiosity": 0.125,
+        "expression": 0.125,
+        "unity": 0.125,
+        "observation": 0.125
+      },
+      "vector": [
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125,
+        0.125
+      ],
+      "dominantPoint": 1,
+      "confidence": 0
+    }
+  }
+}

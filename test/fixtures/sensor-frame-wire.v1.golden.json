@@ -1,0 +1,16 @@
+{
+  "format": "psync.sensor-frame.v1",
+  "payload": {
+    "schemaVersion": "1.0.0",
+    "createdAt": "2026-03-05T12:00:00.000Z",
+    "data": {
+      "timestampMs": 1710000001111,
+      "heartRateBpm": 71,
+      "hrv": 0.61,
+      "eeg": {
+        "alpha": 0.57,
+        "beta": 0.24
+      }
+    }
+  }
+}
